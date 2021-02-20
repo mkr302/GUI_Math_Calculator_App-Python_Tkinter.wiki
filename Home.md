@@ -1,4 +1,4 @@
-# Welcome to the GUI_Math_Calculator_App-Python_Tkinter wiki!
+# Welcome to the Basic Mathematical Calculator (GUI) Application - Python/Tkinter wiki!
 
 #### 1) Installation of packages:
 
